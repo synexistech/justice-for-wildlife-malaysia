@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Justice for Wildlife Malaysia (JWM) - National Digital Repository
+
+## Overview
+
+The **Justice for Wildlife Malaysia (JWM) Repository** is a centralized, secure digital platform designed to empower Malaysian prosecutors, judges, and law enforcement agencies. This system enhances prosecutorial capacity for wildlife crimes by providing critical legal data, species intelligence, and case precedents in a unified interface.
+
+## Key Features
+
+-   **Centralized Case Repository**: A secure database of past wildlife crime cases, judgments, and legal precedents.
+-   **Interactive Hotspot Map**: Live surveillance visualization tracking wildlife crime hotspots across Peninsular Malaysia, Sabah, and Sarawak.
+-   **AI Legal Assistant (Emilia Henderson)**: An intelligent virtual assistant trained on the Wildlife Conservation Act 2010 to assist prosecutors with quick legal references and penalty checks.
+-   **Expert Witness Directory**: A curated registry of forensic experts and wildlife biologists to support prosecution cases.
+-   **Secure Access Control**: Role-based access management ensuring only authorized government personnel can access sensitive data.
+
+## Technology Stack
+
+-   **Frontend**: Next.js 14 (React), TypeScript, Tailwind CSS
+-   **UI Components**: Shadcn/UI, Lucide React
+-   **Maps**: Leaflet.js, React-Leaflet
+-   **Animation**: Framer Motion
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+-   Node.js 18.17 or later
+-   npm or yarn
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/your-org/jwm-microsite.git
+    ```
+2.  Navigate to the project directory:
+    ```bash
+    cd jwm-microsite
+    ```
+3.  Install dependencies:
+    ```bash
+    npm install
+    ```
+4.  Start the development server:
+    ```bash
+    npm run dev
+    ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Legal Disclaimer
 
-## Learn More
+This project is a **prototype** developed for demonstration and portfolio purposes. It is **not** an official government system and is not connected to any actual government databases. All data presented is simulated for visualization.
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
